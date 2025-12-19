@@ -6,7 +6,7 @@ computes key funnel metrics, and stores results in MySQL for downstream analytic
 and ML modeling.
 
 ## Architecture
-CSV -> Pandas Cleaning -> Analytics -> MySQL
+**CSV** -> **Pandas Cleaning** -> **Analytics** -> **MySQL**
 
 ## Data Flow
 1. Ingest raw CSV leads
@@ -16,10 +16,10 @@ CSV -> Pandas Cleaning -> Analytics -> MySQL
 5. Persist cleaned leads to MySQL
 
 ## Tech Stack
-- Python
-- Pandas
-- MySQL
-- Docker
+- **Languages:** python
+- **Data Processing:** Pandas
+- **Database:** MySQL
+- **DevOps:** Docker
 
 ## How to Run (Local) 
 ```bash
